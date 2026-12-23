@@ -1,0 +1,74 @@
+# ==========================================================
+# SITIO DEL CURSO
+# Edita solo lo marcado con  # <-- CURSO
+# Los datos del curso (nombre, código, ciclo) están en _variables.yml
+# El color de acento está en _brand.yml
+# ==========================================================
+
+project:
+  type: website
+  output-dir: docs            # GitHub Pages: Settings > Pages > /docs
+  render:
+    - "*.qmd"
+    - "**/*.qmd"
+  resources:
+    - ".nojekyll"               # GitHub Pages sirve docs/ tal cual
+    - "assets/img/**"
+    - "programa/*.pdf"
+    - "**/*.pdf"
+    - "**/*.xlsx"
+    - "**/*.csv"
+    - "**/*.R"
+
+execute:
+  freeze: auto                # R se ejecuta solo al cambiar el .qmd
+
+lang: es
+
+website:
+  title: "Gestión del Riesgo e Impacto Ambiental de Proyectos · 304 FP"           # <-- CURSO
+  site-url: "https://paulo-garrido.github.io/riesgo-ambiental-304fp/"   # <-- CURSO
+  description: "Sitio del curso · Maestría en Formulación y Evaluación de Proyectos · EEP · FCE · USAC"
+  favicon: assets/img/logo-usac.png
+  search: true
+  page-navigation: true
+  back-to-top-navigation: true
+  open-graph: true
+
+  navbar:
+    title: "Gestión del Riesgo · 304 FP"          # nombre corto: el completo no cabe en la barra
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Programa"
+        href: programa.qmd
+      - text: "Sesiones"
+        href: sesiones/index.qmd
+      - text: "Estudios de caso"
+        href: casos/index.qmd
+      - text: "Tareas"
+        href: tareas/index.qmd
+      - text: "Lecturas"
+        href: lecturas/index.qmd
+      - text: "Docente"
+        href: docente.qmd
+    right:
+      - icon: grid-3x3-gap
+        href: https://paulo-garrido.github.io/
+        aria-label: "Todos los cursos"
+        text: "Cursos"
+
+  page-footer:
+    left: |
+      **Gestión del Riesgo e Impacto Ambiental de Proyectos · 304 FP**<br>
+      Maestría en Formulación y Evaluación de Proyectos
+    center: |
+      [Todos los cursos](https://paulo-garrido.github.io/)
+    right: |
+      Escuela de Estudios de Postgrado<br>
+      Facultad de Ciencias Económicas · USAC
+
+format:
+  curso-html:
+    theme:
+      light: [cosmo, _extensions/paulo-garrido/curso/curso.scss, assets/curso.scss]

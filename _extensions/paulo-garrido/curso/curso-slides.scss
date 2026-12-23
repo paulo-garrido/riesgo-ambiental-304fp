@@ -1,0 +1,273 @@
+/*-- scss:defaults --*/
+
+// ==========================================================
+// DIAPOSITIVAS · tema común (RevealJS)
+// Uso en el .qmd:  format: curso-revealjs
+// ==========================================================
+
+$navy:   #0b2e4f !default;
+$navy-2: #164873 !default;
+$navy-3: #1f5b8a !default;
+$ink:   #25313c !default;
+$muted: #65717d !default;
+$line:  #e1e7ec !default;
+$blue-light: #eef4f8 !default;
+
+// Valor por defecto si el curso no define acento en _brand.yml.
+// El acento real se resuelve en CSS: var(--brand-acento).
+$acento: #f97316 !default;
+
+$font-family-sans-serif: "Inter", "Aptos", "Helvetica Neue", Arial, sans-serif;
+$presentation-font-size-root: 32px;
+$presentation-line-height: 1.38;
+$presentation-heading-font: $font-family-sans-serif;
+$presentation-heading-color: $navy;
+$presentation-heading-font-weight: 750;
+$presentation-heading-letter-spacing: -.02em;
+$presentation-h1-font-size: 2.2em;
+$presentation-h2-font-size: 1.35em;
+$presentation-h3-font-size: 1.05em;
+$presentation-title-slide-text-align: left;
+
+$body-bg: #ffffff;
+$body-color: $ink;
+$link-color: $navy-2;   // los enlaces toman el acento por CSS (abajo)
+
+$code-color: $navy-2;
+$code-block-bg: #f6f8fa;
+$code-block-border-color: $line;
+$code-block-font-size: .74em;
+
+$callout-color-note: $navy-3;
+
+
+/*-- scss:rules --*/
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+:root {
+  --navy: #{$navy};
+  --navy-2: #{$navy-2};
+  --acento: var(--brand-acento, #{$acento});
+  --acento-hover: color-mix(in srgb, var(--acento) 88%, white);
+  --acento-suave: color-mix(in srgb, var(--acento) 10%, white);
+  --acento-claro: color-mix(in srgb, var(--acento) 55%, white);
+  --muted: #{$muted};
+  --line: #{$line};
+}
+
+.reveal .slide { text-align: left; }
+
+// ---------- Títulos de diapositiva ----------
+.reveal h2 {
+  margin-bottom: .7em;
+  &::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    margin-top: .28em;
+    border-radius: 2px;
+    background: var(--acento);
+  }
+}
+.reveal .center h2::after,
+.reveal h2.center::after { margin-left: auto; margin-right: auto; }
+
+.reveal h3 { color: var(--navy-2); }
+
+.reveal p, .reveal li { line-height: 1.38; }
+.reveal ul, .reveal ol { margin-left: 1em; }
+.reveal li::marker { color: var(--acento); }
+.reveal strong { color: var(--navy); }
+
+// ---------- Portada ----------
+.reveal .slides section.quarto-title-block {
+  text-align: left;
+  padding-top: 1.4em;
+
+  .title {
+    color: white;
+    font-size: 2.1em;
+    font-weight: 850;
+    line-height: 1.02;
+    letter-spacing: -.045em;
+    max-width: 88%;
+  }
+
+  .subtitle {
+    margin-top: .5em;
+    color: rgba(255, 255, 255, .82);
+    font-size: 1em;
+    font-weight: 500;
+    max-width: 80%;
+  }
+
+  .quarto-title-authors { justify-content: flex-start; margin-top: 2.2em; }
+  .quarto-title-author-name { color: white; font-weight: 700; font-size: .8em; }
+  .quarto-title-affiliation { color: rgba(255, 255, 255, .7); font-size: .6em; }
+  .date { color: var(--acento-claro); font-size: .6em; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+
+  .title::before {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 6px;
+    margin-bottom: .6em;
+    border-radius: 3px;
+    background: var(--acento);
+  }
+}
+
+// ---------- Diapositivas de sección (# Título) ----------
+.reveal .slides section.seccion:not(.quarto-title-block) {
+  text-align: left;
+  h1 {
+    text-align: left;
+    color: white;
+    font-size: 2em;
+    font-weight: 850;
+    letter-spacing: -.04em;
+    line-height: 1.05;
+    &::after {
+      content: "";
+      display: block;
+      width: 80px;
+      height: 6px;
+      margin-top: .45em;
+      border-radius: 3px;
+      background: var(--acento);
+    }
+  }
+  p { color: rgba(255, 255, 255, .8); }
+}
+
+// ---------- Logo y pie ----------
+.reveal .slide-logo {
+  max-height: 44px !important;
+  bottom: 10px !important;
+  left: 58px !important;
+  right: auto !important;
+  mix-blend-mode: multiply;
+}
+.reveal.has-dark-background .slide-logo { opacity: 0; }
+
+.reveal .controls { color: var(--acento); }
+.reveal .slide-menu-button .fas,
+.reveal .slide-menu-button a { color: var(--navy) !important; }
+.reveal.has-dark-background .slide-menu-button .fa-bars::before { filter: brightness(0) invert(1); }
+.reveal.has-dark-background .slide-menu-button a,
+.reveal.has-dark-background .slide-menu-button .fas,
+.reveal.has-dark-background .controls { color: white !important; }
+
+.reveal .footer {
+  color: var(--muted);
+  font-size: .44em !important;
+  font-weight: 600;
+  letter-spacing: .03em;
+}
+
+.reveal .slide-number {
+  color: var(--navy) !important;
+  background: transparent !important;
+  font-weight: 700;
+}
+
+.reveal .progress { color: var(--acento); height: 4px; }
+
+// Pie y número en blanco sobre fondos oscuros
+.reveal.has-dark-background .footer,
+.reveal.has-dark-background .slide-number { color: rgba(255, 255, 255, .7) !important; }
+
+// ==========================================================
+// CAJAS Y UTILIDADES DE CONTENIDO
+// ==========================================================
+
+// Idea central
+.reveal .important,
+.reveal .idea {
+  background: var(--blue-light);
+  border-left: 8px solid var(--navy-2);
+  padding: .65em .9em;
+  border-radius: 12px;
+  color: var(--navy);
+  margin: .6em 0;
+}
+
+// Definición / concepto
+.reveal .definicion {
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--acento);
+  border-radius: 14px;
+  padding: .6em .9em;
+  margin: .6em 0;
+  background: white;
+  box-shadow: 0 8px 22px rgba($navy, .06);
+
+  > p:first-child strong:first-child,
+  .titulo {
+    display: block;
+    color: var(--acento);
+    font-size: .62em;
+    font-weight: 850;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+}
+
+// Ecuación destacada
+.reveal .ecuacion {
+  background: #fbfcfd;
+  border: 1px dashed #c9d5de;
+  border-radius: 14px;
+  padding: .3em .8em;
+  margin: .6em 0;
+  text-align: center;
+}
+
+// Aplicación a proyectos
+.reveal .aplicacion {
+  background: var(--acento-suave);
+  border-left: 8px solid var(--acento);
+  padding: .6em .9em;
+  border-radius: 12px;
+  margin: .6em 0;
+}
+
+.reveal .big {
+  font-size: 1.35em;
+  line-height: 1.22;
+  color: var(--navy);
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+.reveal .muted, .reveal .nota { color: var(--muted); }
+.reveal .nota { font-size: .62em; }
+.reveal .acento { color: var(--acento); }
+.reveal .center, .reveal .center-title { text-align: center; }
+
+.reveal .fuente {
+  margin-top: .6em;
+  color: var(--muted);
+  font-size: .5em;
+  font-style: italic;
+}
+
+// Tablas
+.reveal table {
+  font-size: .7em;
+  border-collapse: collapse;
+  th { color: var(--navy); border-bottom: 2px solid var(--navy) !important; }
+  td { border-bottom: 1px solid var(--line); }
+}
+
+.reveal .columns { gap: 1.4em; }
+.reveal .math.display { margin: .5em 0; }
+.reveal .fragment.highlight-acento.visible { color: var(--acento); }
+
+// Callouts más compactos
+.reveal .callout { font-size: .82em; }
+
+.reveal a { color: var(--acento); }
+.reveal ::selection { background: var(--acento-suave); }

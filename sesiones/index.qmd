@@ -1,0 +1,18 @@
+---
+title: "Sesiones"
+subtitle: "Presentaciones y materiales de cada clase"
+toc: false
+listing:
+  contents: "sesion*.qmd"
+  type: table
+  sort: "order"
+  fields: [order, title, date, description]
+  field-display-names:
+    order: "N.º"
+    title: "Sesión"
+    date: "Fecha"
+    description: "Tema"
+  date-format: "D MMM YYYY"
+  filter-ui: false
+  sort-ui: false
+---

@@ -1,0 +1,30 @@
+---
+title: "Sesión 1 · Por definir"
+description: "Tema por definir"
+# date: AAAA-MM-DD        # Por definir
+order: 1
+---
+
+## Objetivo
+
+Por definir.
+
+## Materiales
+
+::: ficha-recursos
+[[]{.bi .bi-easel2} Presentación](../presentaciones/sesion01/index.qmd)
+
+[[]{.bi .bi-journal-text} Estudio de caso 1](../casos/caso01.qmd)
+
+[[]{.bi .bi-file-earmark-pdf} Lecturas](../lecturas/index.qmd)
+:::
+
+## Contenido
+
+Por definir.
+
+::: aviso
+### Para la próxima sesión
+
+Por definir.
+:::

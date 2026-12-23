@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+
+// Ajustes propios de ESTE curso (opcional).
+// Lo común está en _extensions/paulo-garrido/curso/curso.scss: no lo edites aquí.
+
+/*-- scss:rules --*/
+
+// Ejemplo:
+// .resource-card h3 { font-size: 1.3rem; }
+
+// Índice "En esta página": usar el acento del curso (la plantilla deja el naranja por defecto).
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > a:hover {
+  color: var(--acento) !important;
+  border-left-color: var(--acento) !important;
+}
+
+// Menú: "Estudios de caso" y "Cursos" en una sola línea.
+.navbar .nav-link { white-space: nowrap; }

@@ -1,0 +1,32 @@
+---
+title: "Estudio de caso 1 · Por definir"
+description: "Caso por definir"
+# date: AAAA-MM-DD        # Por definir
+order: 1
+---
+
+::: aviso
+### Entrega
+
+**Fecha límite:** Por definir · **Formato:** Por definir
+:::
+
+## Objetivo
+
+Por definir.
+
+## El proyecto
+
+Por definir: qué proyecto es, dónde se ubica y en qué contexto se desarrolla.
+
+## Documentos y datos
+
+Por definir. Los archivos del caso se guardan en `casos/recursos/` y se enlazan aquí.
+
+## Preguntas para el análisis
+
+1. Por definir.
+
+## Fuentes
+
+Por definir.

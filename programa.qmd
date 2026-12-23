@@ -1,0 +1,51 @@
+---
+title: "Programa del curso"
+subtitle: "{{< var curso.nombre >}} · {{< var curso.codigo >}} · {{< var curso.ciclo >}}"
+---
+
+::: aviso
+### Programa oficial
+
+**Por definir:** el programa aprobado se publicará aquí en PDF.
+
+<!-- Al guardar el PDF en programa/programa.pdf, reemplazar el texto anterior por:
+[Descargar programa (PDF)](programa/programa.pdf){.course-btn .outline}
+-->
+:::
+
+## Datos del curso
+
+| | |
+|:--|:--|
+| **Curso** | {{< var curso.nombre >}} · {{< var curso.codigo >}} |
+| **Ciclo** | {{< var curso.ciclo >}} |
+| **Docente** | {{< var docente.nombre >}} |
+| **Horario** | {{< var curso.horario >}} |
+| **Modalidad** | {{< var curso.modalidad >}} |
+
+## Descripción
+
+{{< var curso.descripcion >}}
+
+## Objetivos
+
+1. **General.** Por definir.
+2. **Específicos.** Por definir.
+
+## Contenido
+
+| Sesión | Fecha | Tema | Estudio de caso / tarea |
+|:------:|:------|:-----|:------------------------|
+| 1 | Por definir | Por definir | Por definir |
+
+## Evaluación
+
+| Componente | Ponderación |
+|:-----------|------------:|
+| Estudios de caso | Por definir |
+| Tareas | Por definir |
+| **Total** | **100 %** |
+
+## Bibliografía
+
+Por definir. Se amplía en [Lecturas](lecturas/index.qmd).

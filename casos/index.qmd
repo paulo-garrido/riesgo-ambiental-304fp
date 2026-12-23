@@ -1,0 +1,18 @@
+---
+title: "Estudios de caso"
+subtitle: "Análisis de riesgos e impacto ambiental en proyectos concretos"
+toc: false
+listing:
+  contents: "caso*.qmd"
+  type: table
+  sort: "order"
+  fields: [order, title, date, description]
+  field-display-names:
+    order: "N.º"
+    title: "Estudio de caso"
+    date: "Sesión"
+    description: "Qué se analiza"
+  date-format: "D MMM YYYY"
+  filter-ui: false
+  sort-ui: false
+---

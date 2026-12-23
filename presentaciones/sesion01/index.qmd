@@ -1,0 +1,60 @@
+---
+title: "Sesión 1 · Por definir"
+subtitle: "Gestión del Riesgo e Impacto Ambiental de Proyectos · 304 FP"
+author:
+  - name: "Paulo Garrido"
+    affiliations: "Maestría en Formulación y Evaluación de Proyectos · EEP · FCE · USAC"
+# date: AAAA-MM-DD        # Por definir
+date-format: "D [de] MMMM [de] YYYY"
+format:
+  curso-revealjs:
+    logo: ../../assets/img/logo-usac.png
+    footer: "Gestión del Riesgo e Impacto Ambiental de Proyectos · 304 FP"
+---
+
+## Agenda
+
+1. Motivación
+2. Concepto central
+3. Modelo y ecuaciones
+4. Aplicación a proyectos
+
+# Motivación
+
+## Una idea central
+
+::: idea
+**Idea central.** Por definir.
+:::
+
+# Concepto central
+
+## Definición
+
+::: definicion
+**Definición.** Por definir.
+:::
+
+# Modelo y ecuaciones
+
+## Modelo
+
+::: ecuacion
+Por definir.
+:::
+
+# Aplicación a proyectos
+
+## Aplicación
+
+::: aplicacion
+**Aplicación a proyectos.** Por definir.
+:::
+
+::: fuente
+Fuente: por definir.
+:::
+
+## Cierre {.center}
+
+[Pregunta de cierre por definir]{.big}

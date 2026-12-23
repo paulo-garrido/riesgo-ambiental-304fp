@@ -1,0 +1,18 @@
+---
+title: "Lecturas"
+subtitle: "Bibliografía y documentos de apoyo"
+---
+
+## Bibliografía básica
+
+Por definir.
+
+## Lecturas por sesión
+
+### Sesión 1
+
+Por definir. Los PDF se guardan en `lecturas/recursos/` y se enlazan aquí.
+
+## Recursos complementarios
+
+Por definir.

@@ -1,0 +1,155 @@
+---
+title: "Inicio"
+page-layout: full
+toc: false
+---
+
+::: {.course-hero style="background-image: url(assets/img/usac-campus.jpg)"}
+
+::: hero-topline
+**{{< var curso.nombre >}} · {{< var curso.codigo >}}**
+
+**Curso {{< var curso.ciclo >}}**
+:::
+
+::: hero-content
+::: hero-kicker
+{{< var programa.maestria >}}
+:::
+
+# {{< var curso.lema >}}
+
+::: hero-subtitle
+{{< var programa.escuela >}} · {{< var curso.codigo >}} · Ciclo {{< var curso.ciclo >}}
+:::
+
+::: hero-actions
+[Explorar sesiones →](sesiones/index.qmd){.course-btn .primary}
+
+[Ver programa](programa.qmd){.course-btn .secondary}
+:::
+:::
+
+::: hero-bottom
+**{{< var programa.escuela >}}**
+
+{{< var programa.facultad >}} · {{< var programa.universidad >}}
+:::
+
+:::
+
+::: home-intro
+::: section-eyebrow
+El curso
+:::
+
+## {{< var curso.descripcion >}}
+
+**Por definir:** presentación del curso (qué problemas aborda, qué herramientas desarrolla y cómo se aplican a la formulación y evaluación de proyectos).
+:::
+
+::: resource-grid
+
+::: resource-card
+::: card-number
+01
+:::
+
+### Sesiones
+
+Presentaciones interactivas, contenidos y materiales de cada clase.
+
+[Ver sesiones →](sesiones/index.qmd){.card-link}
+:::
+
+::: resource-card
+::: card-number
+02
+:::
+
+### Estudios de caso
+
+Análisis de proyectos concretos: sus riesgos y su impacto ambiental.
+
+[Ver estudios de caso →](casos/index.qmd){.card-link}
+:::
+
+::: resource-card
+::: card-number
+03
+:::
+
+### Tareas
+
+Instrucciones, formatos de entrega y rúbricas de las actividades evaluadas.
+
+[Ver tareas →](tareas/index.qmd){.card-link}
+:::
+
+::: resource-card
+::: card-number
+04
+:::
+
+### Lecturas
+
+Bibliografía y documentos que complementan las sesiones.
+
+[Ver lecturas →](lecturas/index.qmd){.card-link}
+:::
+
+:::
+
+::: course-strip
+::: strip-item
+::: strip-value
+{{< var curso.sesiones >}}
+:::
+::: strip-label
+Sesiones
+:::
+:::
+
+::: strip-item
+::: strip-value
+{{< var curso.casos >}}
+:::
+::: strip-label
+Estudios de caso
+:::
+:::
+
+::: strip-item
+::: strip-value
+{{< var curso.ciclo >}}
+:::
+::: strip-label
+Ciclo
+:::
+:::
+
+::: strip-item
+::: strip-value
+{{< var curso.codigo >}}
+:::
+::: strip-label
+Código
+:::
+:::
+:::
+
+::: teacher-mini
+![](assets/img/paulo-garrido.jpg){.teacher-avatar}
+
+::: teacher-mini-info
+::: section-eyebrow
+Docente
+:::
+
+### {{< var docente.nombre >}}
+
+{{< var docente.titulo >}}
+
+[Ver perfil →](docente.qmd){.card-link}
+:::
+:::

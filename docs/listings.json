@@ -1,0 +1,20 @@
+[
+  {
+    "listing": "/casos/index.html",
+    "items": [
+      "/casos/caso01.html"
+    ]
+  },
+  {
+    "listing": "/sesiones/index.html",
+    "items": [
+      "/sesiones/sesion01.html"
+    ]
+  },
+  {
+    "listing": "/tareas/index.html",
+    "items": [
+      "/tareas/tarea01.html"
+    ]
+  }
+]

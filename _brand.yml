@@ -1,0 +1,14 @@
+# ==========================================================
+# IDENTIDAD DEL CURSO
+# Solo cambia "acento". El resto (azul institucional) es común.
+#
+# Acentos sugeridos para 2027-I:
+#   005FP Matemática Aplicada .......... "#7c3aed"  (violeta)
+#   100FP Microeconomía ................ "#0e9f6e"  (verde)
+#   304FP Gestión del Riesgo ........... "#d97706"  (ámbar)
+#   200FP Macroeconomía (2026) ......... "#f97316"  (naranja, original)
+# ==========================================================
+
+color:
+  palette:
+    acento: "#d97706"

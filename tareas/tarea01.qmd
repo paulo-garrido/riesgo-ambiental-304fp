@@ -1,0 +1,22 @@
+---
+title: "Tarea 1 · Por definir"
+description: "Actividad por definir"
+# date: AAAA-MM-DD        # Por definir
+order: 1
+---
+
+::: aviso
+### Entrega
+
+**Fecha límite:** Por definir · **Formato:** Por definir · **Ponderación:** Por definir
+:::
+
+## Instrucciones
+
+1. Por definir.
+
+## Rúbrica
+
+| Criterio | Excelente | Satisfactorio | Insuficiente | Puntos |
+|:---------|:----------|:--------------|:-------------|-------:|
+| Por definir | Por definir | Por definir | Por definir | Por definir |

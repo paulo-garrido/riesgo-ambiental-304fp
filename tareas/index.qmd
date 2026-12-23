@@ -1,0 +1,18 @@
+---
+title: "Tareas"
+subtitle: "Actividades evaluadas, instrucciones y rúbricas"
+toc: false
+listing:
+  contents: "tarea*.qmd"
+  type: table
+  sort: "order"
+  fields: [order, title, date, description]
+  field-display-names:
+    order: "N.º"
+    title: "Tarea"
+    date: "Entrega"
+    description: "Descripción"
+  date-format: "D MMM YYYY"
+  filter-ui: false
+  sort-ui: false
+---

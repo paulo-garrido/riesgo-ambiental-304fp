@@ -1,0 +1,30 @@
+# ==========================================================
+# DATOS DEL CURSO
+# Se usan en las páginas con  {{< var curso.nombre >}}
+# Lo que falta dice "Por definir": buscar ese texto en el repositorio.
+# (En _quarto.yml hay que escribirlos a mano: menú y pie.)
+# ==========================================================
+
+curso:
+  codigo: "304 FP"
+  nombre: "Gestión del Riesgo e Impacto Ambiental de Proyectos"
+  ciclo: "2027-I"
+  lema: "Gestión del Riesgo e Impacto Ambiental de Proyectos"            # Por definir: frase que diga para qué sirve el curso (título grande de la portada)
+  descripcion: "Identificación, medición y gestión de riesgos; evaluación del impacto ambiental de proyectos."
+  horario: "Por definir"
+  modalidad: "Por definir"
+  sesiones: "Por definir"
+  casos: "Por definir"
+  repositorio: "https://github.com/paulo-garrido/riesgo-ambiental-304fp"
+
+programa:
+  maestria: "Maestría en Formulación y Evaluación de Proyectos"
+  escuela: "Escuela de Estudios de Postgrado"
+  facultad: "Facultad de Ciencias Económicas"
+  universidad: "Universidad de San Carlos de Guatemala"
+
+docente:
+  nombre: "Paulo Garrido"
+  titulo: "Docente del curso"
+  correo: "Correo por definir"
+  pagina: "https://paulo-garrido.github.io/"

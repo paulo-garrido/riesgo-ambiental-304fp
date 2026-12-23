@@ -1,0 +1,10 @@
+/.quarto/
+/_site/
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*_files/libs/
+# Datos de estudiantes: nunca al repositorio público
+evaluaciones/entregas/
+evaluaciones/notas*
